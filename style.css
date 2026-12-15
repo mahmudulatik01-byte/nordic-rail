@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+   font-family: Inter, Arial, sans-serif;
+    background-color: #f2f5f4;
+    color: #222222;
+    min-width: 1024px;
+}
+
+.header {
+    background-color: #124c3b;
+    color: white;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+.steps {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 0;
+    color: #124c3b;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    width: 140px;
+}
+
+button {
+    background-color: #124c3b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+}
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+.train {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.btn {
+    background-color: #124c3b;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+.journey {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.ticket {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 2px solid lightgray;
+    border-radius: 8px;
+}
+
+.selected {
+    background-color: #e1efe7;
+    border: 2px solid #124c3b;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.steps a {
+    color: #124c3b;
+    text-decoration: none;
+}
+.summary {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.summary label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.summary input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
